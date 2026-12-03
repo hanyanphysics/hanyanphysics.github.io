@@ -1,6 +1,8 @@
 name: Publish CV from Overleaf
 
 on:
+  push:
+    branches: [master]
   schedule:
     # Run once per day at 09:17 Japan Standard Time (00:17 UTC).
     - cron: "17 0 * * *"
